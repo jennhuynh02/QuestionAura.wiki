@@ -2,7 +2,7 @@ Welcome to the QuestionAura wiki!
 
 This is our schema:
 
-users
+# **users**
 | Column Name     | Data Type     | Details                 |
 | --------------- |:-------------:| -----------------------:|
 | id              | integer       | not null, primary key   |
