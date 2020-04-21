@@ -40,7 +40,7 @@ This is our schema:
 | `updated_at`      | datetime      | not null                |
 * `responder_id` references `users`
 * `question_id` references `questions`
-* index on `[:question_id, :user_id], index: true`
+* index on `[:responder_id, :user_id], index: true`
 
 # **`upvotes`**
 | Column Name       | Data Type     | Details                 |
