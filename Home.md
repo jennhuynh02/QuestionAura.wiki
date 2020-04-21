@@ -1,6 +1,9 @@
 Welcome to the QuestionAura wiki!
 
-| Tables        | Are           | Cool  |
+This is our schema:
+
+users
+| Column Name   | Data Type     | Details|
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
