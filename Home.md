@@ -26,8 +26,7 @@ This is our schema:
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * `author_id` references users
-* index on `author_id`
-
+* index on `[:author_id, :title_id], index: true`
 
 # **`responses`**
 | Column Name       | Data Type     | Details                 |
@@ -41,4 +40,14 @@ This is our schema:
 | `updated_at`      | datetime      | not null                |
 * `responder_id` references `users`
 * `question_id` references `questions`
-* index on `[:question_id,user_id], unique: true`
+* index on `[:question_id, :user_id], index: true`
+
+# **`upvotes`**
+| Column Name       | Data Type     | Details                 |
+| ----------------- |:-------------:| -----------------------:|
+| `user_id`         | integer       | not null,indexed,foreign key |
+| `upvoteable_type` | string        | not null,indexed,foreign key |
+| `upvoteable_id`   | integer       | not null                |
+| `created_at`      | datetime      | not null                |
+| `updated_at`      | datetime      | not null                |
+* index on `[:upvoteable_type, :upvoteable_id], index: true`
