@@ -1,4 +1,4 @@
-Quora
+QuestionAura Features
 1. Questions
 2. Answers/comments on answers
 3. Search Questions
