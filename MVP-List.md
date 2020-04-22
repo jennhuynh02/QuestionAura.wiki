@@ -2,13 +2,16 @@
 
 1. Questions
 * Users can sign up, sign in, and logout.
+* Users
 
 2. Answers/comments on answers
+* Users
 
 3. Search Questions
+* Users
 
 4. Topics/Tags
-
+* Users
 
 * Bonus: Upvotes, order questions by popularity
 * Bonus: Replies to comments
