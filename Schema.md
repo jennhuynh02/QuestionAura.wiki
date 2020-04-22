@@ -41,6 +41,14 @@ This is our schema:
 * index on `[:responder_id, :id], index: true`
 
 
+# **`topics`**
+| Column Name       | Data Type     | Details                 |
+| ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
+| `name`            | string        | not null, unique        |
+
+
+BONUS SCHEMAS FRAMEWORK:
 # **`response_shares`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
