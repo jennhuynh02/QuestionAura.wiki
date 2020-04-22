@@ -142,11 +142,11 @@ This is our schema:
 # **`upvotes`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
-| `upvoteable_type` | string        | not null,indexed,foreign key |
-| `upvoteable_id`   | integer       | not null                |
+| `post_id`         | string        | not null,indexed,foreign key |
+| `user_id`         | integer       | not null                |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* index on `[:upvoteable_type, :upvoteable_id], index: true`
+* index on `[:post_id, :user_id], index: true`
 
 
 # **`downvotes`**
