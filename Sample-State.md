@@ -1,0 +1,67 @@
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "isaacstein",
+        authoredQuestionIds: [1,2],
+      },
+      2: {
+        id: 2,
+        username: "allthewayne",
+        authoredQuestionIds: [3],
+      },
+      3: {
+        id: 3,
+        username: "jayjames",
+        authoredQuestionIds: [4,5],
+      }
+    },
+    questions: {
+      1: {
+        id: 1,
+        title: "What's the best strategy for becoming a Leet-codeist?",
+        body: "I want to improve my skills in coding algorithms.",
+        authorId: 1,        
+      },
+      2: {
+        id: 2,
+        username: "What was your experience like at App Academy?  Did you end up finding a job?",
+        body: "I currently attend App Academy and am curious to know other people's experience and how AA has changed their life.",
+        authorId: 1,
+      },
+      3: {
+        id: 3,
+        username: "What are some of the best tech companies to work for?",
+        body: "In terms of: culture, room for growth, salary, perks, etc.",
+        authorId: 2,
+      },
+      4: {
+        id: 4,
+        username: "What programming languages are important to know?",
+        body: "I'm currently learning Ruby and Javascript and am wondering if there are any other languages I should learn (python, C, etc,).",
+        authorId: 3,
+      },
+      5: {
+        id: 5,
+        username: "What are useful websites/applications for finance?",
+        body: "I'm looking for tools for investing and managing my finances.",
+        authorId: 3,
+      }
+    },
+    answers: {
+      1: {
+        id: 1,
+        response: "Practice makes perfect. To get good at Leet code, you should start working on the easy ones until you are prepared for the medium and hard questions.  Overtime, you will become familiar with your high level and low level strategies for solving problems.",
+        authorId: 1,        
+      }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 3 }
+}
