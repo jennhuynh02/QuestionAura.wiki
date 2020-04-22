@@ -70,7 +70,7 @@ This is our schema:
 # **`downvotes`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
-| `user_id`         | integer       | not null,indexed,foreign key |
+| `viewer_id`       | integer       | not null,indexed,foreign key |
 | `downvoteable_type` | string      | not null                |
 | `downvoteable_id`   | integer     | not null                |
 | `created_at`      | datetime      | not null                |
@@ -82,8 +82,8 @@ This is our schema:
 # **`follows`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
-| `followable_type` | string        | not null,indexed,foreign key |
-| `followable_id`   | integer       | not null                |
+| `followable_type` | string        | not null
+| `followable_id`   | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * index on `[:followable_type, :followable_id], index: true`
