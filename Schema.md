@@ -156,7 +156,7 @@ This is our schema:
 | `downvoteable_id`   | integer     | not null                |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* index on `[:upvoteable_type, :upvoteable_id], index: true`
+* index on `[:downvoteable_type, :downvoteable_id], index: true`
 * to downvote: questions and responses
 
 # **`follows`**
