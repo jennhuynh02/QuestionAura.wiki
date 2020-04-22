@@ -167,5 +167,5 @@ This is our schema:
 | `followable_id`   | integer     | not null                |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* index on `[:upvoteable_type, :upvoteable_id], index: true`
+* index on `[:followable_type, :followable_id], index: true`
 
