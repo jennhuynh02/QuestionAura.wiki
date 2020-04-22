@@ -14,9 +14,17 @@
 
 ## 4. Search Questions
 * Users can search for related questions/answers using a search bar.
+* Users can search for topics(categories) and posts with defined hashtags.
 
 ## 5. Topics/Tags
-* Users can follow topics(categories) and posts with define hashtags.
+* Users can follow topics(categories) and posts with defined hashtags.
+
+## 6. Follows
+* Users can follow topics(categories) and posts with definee hashtags.
+
+## 7. README
+* Explains how to download and utilize application.
+
 
 ## * Bonus: Upvotes, order questions by popularity
 ## * Bonus: Replies to comments
