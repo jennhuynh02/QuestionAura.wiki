@@ -5,16 +5,19 @@
         id: 1,
         username: "isaacstein",
         authoredQuestionIds: [1,2],
+        authoredAnswerIds: [],
       },
       2: {
         id: 2,
         username: "allthewayne",
         authoredQuestionIds: [3],
+        authoredAnswerIds: [],
       },
       3: {
         id: 3,
         username: "jayjames",
         authoredQuestionIds: [4,5],
+        authoredAnswerIds: [1],
       }
     },
     questions: {
