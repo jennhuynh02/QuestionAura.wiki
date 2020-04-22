@@ -47,6 +47,7 @@ This is our schema:
 # **`response_shares`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
 | `response_id`     | integer       | not null,indexed,foreign key |
 | `viewer_id`       | integer       | not null,indexed,foreign key |
 | `responder_id`    | string        | not null,indexed,foreign key |
@@ -60,6 +61,7 @@ This is our schema:
 # **`upvotes`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
 | `viewer_id`       | integer       | not null,indexed,foreign key |
 | `response_id`     | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
@@ -70,6 +72,7 @@ This is our schema:
 # **`downvotes`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
 | `viewer_id`       | integer       | not null,indexed,foreign key |
 | `downvoteable_type` | string      | not null                |
 | `downvoteable_id`   | integer     | not null                |
@@ -82,6 +85,8 @@ This is our schema:
 # **`follows`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
+| `user_id`         | integer       | not null,indexed,foreign key |
 | `followable_type` | string        | not null
 | `followable_id`   | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
