@@ -79,7 +79,6 @@ This is our schema:
 | `updated_at`      | datetime      | not null                |
 * index on `[:downvoteable_type, :downvoteable_id], index: true`
 
-This is our schema:
 
 # **`users`**
 | Column Name       | Data Type     | Details                 |
