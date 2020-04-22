@@ -3,5 +3,5 @@ QuestionAura Features
 2. Answers/comments on answers
 3. Search Questions
 4. Topics/Tags
-Bonus: Upvotes, order questions by popularity
-Bonus: Replies to comments
+* Bonus: Upvotes, order questions by popularity
+* Bonus: Replies to comments
