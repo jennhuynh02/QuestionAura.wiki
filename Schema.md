@@ -162,7 +162,6 @@ This is our schema:
 # **`follows`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
-| `user_id`         | integer       | not null,indexed,foreign key |
 | `followable_type` | string      | not null,indexed,foreign key |
 | `followable_id`   | integer     | not null                |
 | `created_at`      | datetime      | not null                |
