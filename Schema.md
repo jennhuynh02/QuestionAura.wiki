@@ -42,6 +42,7 @@ This is our schema:
 | `updated_at`      | datetime      | not null                |
 * `responder_id` references `users`
 * `question_id` references `questions`
+* index on `[:question_id, :title_id], index: true`
 * index on `[:responder_id, :title_id], index: true`
 
 
@@ -61,19 +62,18 @@ This is our schema:
 # **`upvotes`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
-| `user_id`         | integer       | not null,indexed,foreign key |
-| `upvoteable_type` | string        | not null,indexed,foreign key |
-| `upvoteable_id`   | integer       | not null                |
+| `viewer_id`       | integer       | not null,indexed,foreign key |
+| `response_id`     | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* index on `[:upvoteable_type, :upvoteable_id], index: true`
+* index on `[:response_id, :viewer_id], index: true`
 
 
 # **`downvotes`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `user_id`         | integer       | not null,indexed,foreign key |
-| `downvoteable_type` | string      | not null,indexed,foreign key |
+| `downvoteable_type` | string      | not null                |
 | `downvoteable_id`   | integer     | not null                |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
@@ -147,6 +147,7 @@ This is our schema:
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * index on `[:post_id, :user_id], index: true`
+* upvotes only for question responses
 
 
 # **`downvotes`**
@@ -157,14 +158,15 @@ This is our schema:
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * index on `[:upvoteable_type, :upvoteable_id], index: true`
-
+* to downvote: questions and responses
 
 # **`follows`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
-| `followable_type` | string      | not null,indexed,foreign key |
-| `followable_id`   | integer     | not null                |
+| `followable_type` | string        | not null,indexed,foreign key |
+| `followable_id`   | integer       | not null                |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * index on `[:followable_type, :followable_id], index: true`
+* to follow: questions and other users
 
