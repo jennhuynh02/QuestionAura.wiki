@@ -7,6 +7,7 @@
 
 ## 2. Questions
 * Logged in users can create, edit, and delete questions.
+* Other users can respond to this question, except for the author of the question.
 
 ## 3. Answers/comments on answers
 * Logged in users can answer questions, as well as edit/delete their response.
