@@ -17,10 +17,11 @@
 * Users can search for topics(categories) and posts with defined hashtags.
 
 ## 5. Topics/Tags
-* Users can follow topics(categories) and posts with defined hashtags.
+* Categories will display related questions and answers.
 
 ## 6. Follows
-* Users can follow topics(categories) and posts with definee hashtags.
+* Users can follow topics(categories) and posts with defined hashtags.
+* Users can follow questions to view answers given by other users.
 
 ## 7. README
 * Explains how to download and utilize application.
