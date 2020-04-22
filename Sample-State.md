@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     users: {
       1: {
@@ -61,7 +61,6 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 3 }
-}
+}`
