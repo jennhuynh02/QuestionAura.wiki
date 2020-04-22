@@ -2,12 +2,15 @@
 
 ## 1. Users
 * Users can sign up, sign in, and logout.
+* Users have a private dashboard populated with answers to categories they follow.
+* Users have a public profile page that can be viewed by other users.
 
 ## 2. Questions
-* Logged in users can create questions.
+* Logged in users can create, edit, and delete questions.
 
 ## 3. Answers/comments on answers
-* Logged in users can answer questions and comment on answers.
+* Logged in users can answer questions, as well as edit/delete their response.
+* Logged in users can respond to answers with comments, as well as edit/delete their own.
 
 ## 4. Search Questions
 * Users can search for related questions/answers using a search bar.
