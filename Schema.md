@@ -26,7 +26,7 @@ This is our schema:
 * index on `[:author_id, :title_id], index: true`
 
 
-# **`responses`**
+# **`answers`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
