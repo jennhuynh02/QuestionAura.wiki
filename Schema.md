@@ -78,6 +78,7 @@ This is our schema:
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * index on `[:downvoteable_type, :downvoteable_id], index: true`
+* polymorphic table to downvote both: questions and responses
 
 
 # **`follows`**
@@ -88,5 +89,5 @@ This is our schema:
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * index on `[:followable_type, :followable_id], index: true`
-* to follow: questions and other users
+* polymorphic table to follow both: questions and other users
 
