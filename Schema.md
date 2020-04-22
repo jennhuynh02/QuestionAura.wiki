@@ -48,7 +48,7 @@ This is our schema:
 | `name`            | string        | not null, unique        |
 
 
-BONUS SCHEMAS FRAMEWORK:
+BONUS SCHEMAS:
 # **`response_shares`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
