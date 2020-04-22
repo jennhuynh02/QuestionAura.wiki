@@ -137,28 +137,6 @@ This is our schema:
 * `question_id` references `questions`
 * index on `[:responder_id, :title_id], index: true`
 
-
-# **`upvotes`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `post_id`         | string        | not null,indexed,foreign key |
-| `user_id`         | integer       | not null                |
-| `created_at`      | datetime      | not null                |
-| `updated_at`      | datetime      | not null                |
-* index on `[:post_id, :user_id], index: true`
-* upvotes only for question responses
-
-
-# **`downvotes`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `downvoteable_type` | string      | not null,indexed,foreign key |
-| `downvoteable_id`   | integer     | not null                |
-| `created_at`      | datetime      | not null                |
-| `updated_at`      | datetime      | not null                |
-* index on `[:downvoteable_type, :downvoteable_id], index: true`
-* to downvote: questions and responses
-
 # **`follows`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
