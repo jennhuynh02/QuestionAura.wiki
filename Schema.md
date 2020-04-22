@@ -33,15 +33,14 @@ This is our schema:
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
 | `question_id`     | integer       | not null,indexed,foreign key |
-| `title`           | string        | not null                |
 | `body`            | text          | not null                |
 | `responder_id`    | string        | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * `responder_id` references `users`
 * `question_id` references `questions`
-* index on `[:question_id, :title_id], index: true`
-* index on `[:responder_id, :title_id], index: true`
+* index on `[:question_id, :id], index: true`
+* index on `[:responder_id, :id], index: true`
 
 
 # **`response_shares`**
