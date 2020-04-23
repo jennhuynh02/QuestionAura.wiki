@@ -19,10 +19,10 @@
 -[ ] QuestionShow Container `/question/:questionId`
 
 ### Question
--[ ] QuestionForm Container `/question/new`
+-[ ] QuestionForm Container `/questions/new`
 
 
--[ ] QuestionForm Container `/question/:questionId/edit`
+-[ ] QuestionForm Container `/questions/:questionId/edit`
 
 
 ### Answer
