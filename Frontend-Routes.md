@@ -17,7 +17,7 @@
 
 
 ### Feed
-- [ ] `/dashboard` Dashboard
+- [ ] `/dashboard` Dashboard/Homepage
 
 * - [ ] `/questions/index` Questions Container
 * - [ ] `/question/:question_id` QuestionShow Container
