@@ -48,11 +48,11 @@
 
 
 - [ ] `/users/:user_id/questions` User's questions
-* _user show page w/ posted questions_
+* _user show page (including all questions posted)
 
 
 - [ ] `/users/:user_id/answers` User's answers
-* _profile component w/ posted answers_
+* user show page (including all answers to other users' questions)
 
 
 - [ ] `/users/:user_id/edit` Edit profile information
