@@ -21,10 +21,10 @@
 
 * - [ ] `/questions/index` Questions Container
 * - [ ] `/question/:question_id` QuestionShow Container
-* * - [ ] _Answers Index_
-* * - [ ] _Answers Index Item Container_
-* * - [ ] _Answers Index Item Comments Container_
-* * - [ ] _Answers Index Item Comments Form_
+ * - [ ] _Answers Index_
+ * - [ ] _Answers Index Item Container_
+ * - [ ] _Answers Index Item Comments Container_
+ * - [ ] _Answers Index Item Comments Form_
 
 
 
