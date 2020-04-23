@@ -6,12 +6,12 @@
 
 
 - [ ] `/login` Login page
-* _login container (session)_
+* _login session (container)_
 * _login form (component)_
 
 
 - [ ] `/signup` Signup page
-* _signup container (session)_
+* _signup session (container)_
 * _session form (component)_
 
 
