@@ -1,42 +1,42 @@
 # Routes
 
 ### Main
-- [ ] Navigation Bar Container `/`
+- [ ] `/` Navigation Bar Container 
 
 
-- [ ] Login Container `/login`
+- [ ] `/login` Login Container
 * _LoginSessionForm_
 
 
-- [ ] Signup Container `/signup`
+- [ ] `/signup` Signup Container 
 * _SignupSessionForm_
 
 
 ### Feed
-- [ ] Dashboard Container `/dashboard`
+- [ ] `/dashboard` Dashboard Container
 
 
-- [ ] QuestionShow Container `/question/:questionId`
+- [ ] `/question/:questionId` QuestionShow Container
 * AnswerIndexContainer
 * AnswerIndexItemContainer
 * AnswerIndexItemCommentFormContainer
 
 ### Question
-- [ ] QuestionForm Container `/questions/new`
+- [ ] `/questions/new` QuestionForm Container
 
 
-- [ ] QuestionForm Container `/questions/:questionId/edit`
+- [ ] `/questions/:questionId/edit` QuestionForm Container 
 
 
 ### Answer
-- [ ] AnswerForm Container `/answers/new`
+- [ ] `/answers/new` AnswerForm Container 
 
 
-- [ ] AnswerForm Container `/answers/:answerId/edit`
+- [ ] `/answers/:answerId/edit` AnswerForm Container
 
 
 ### Profile
-- [ ] Profile Container `/users/:userId`
+- [ ] `/users/:userId` Profile Container
 
 
-- [ ] ProfileForm Container `/users/:userId/edit`
+- [ ] `/users/:userId/edit` ProfileForm Container
