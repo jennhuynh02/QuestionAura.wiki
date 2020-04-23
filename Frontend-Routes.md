@@ -12,7 +12,7 @@
 
 - [ ] `/signup` Signup page
 * _signup container (session)_
-* session form (component)_
+* _session form (component)_
 
 
 ### Feed
@@ -29,14 +29,17 @@
 
 
 ### Question
-- [ ] `/questions/new` QuestionForm Container
-
+- [ ] `/questions/new` Ask a question
+* _question container (createQuestion action)_
+* _question form (component)_
 
 - [ ] `/questions/:question_id/edit` QuestionForm Container 
 
 
 ### Answer
-- [ ] `/answers/new` AnswerForm Container 
+- [ ] `/answers/new` Answer a question
+* _answer container (answerQuestion action)_
+* _answer form (component)_
 
 
 - [ ] `/answers/:answer_id/edit` Answer Form Container
@@ -48,11 +51,11 @@
 
 
 - [ ] `/users/:user_id/questions` User's questions
-* _user show page (including all questions posted)
+* _user show page (including all questions posted)_
 
 
 - [ ] `/users/:user_id/answers` User's answers
-* user show page (including all answers to other users' questions)
+* _user show page (including all answers to other users' questions)_
 
 
 - [ ] `/users/:user_id/edit` Edit profile information
