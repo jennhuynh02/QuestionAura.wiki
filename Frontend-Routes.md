@@ -43,8 +43,9 @@
 
 
 ### Profile
-- [ ] `/users/:user_id` Profile Component
+- [ ] `/users/:user_id` Profile page
+* _profile component_
 
 
 - [ ] `/users/:user_id/edit` Profile Container
-* _ProfileForm_
+* _profile form_
