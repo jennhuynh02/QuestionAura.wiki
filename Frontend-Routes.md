@@ -7,12 +7,12 @@
 
 - [ ] `/login` Login page
 * _login container (session)_
-* _login form (session)_
+* _login form (component)_
 
 
 - [ ] `/signup` Signup page
 * _signup container (session)_
-* session form (session)_
+* session form (component)_
 
 
 ### Feed
@@ -44,7 +44,15 @@
 
 ### Profile
 - [ ] `/users/:user_id` Profile page
-* _profile component_
+* _user show page_
+
+
+- [ ] `/users/:user_id/questions` User's questions
+* _user show page w/ posted questions_
+
+
+- [ ] `/users/:user_id/answers` User's answers
+* _profile component w/ posted answers_
 
 
 - [ ] `/users/:user_id/edit` Edit profile information
