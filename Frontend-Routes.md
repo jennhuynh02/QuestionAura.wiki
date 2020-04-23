@@ -5,11 +5,11 @@
 
 
 -[ ] Login Container `/login`
-* SessionForm
+* LoginSessionForm
 
 
 -[ ] Signup Container `/signup`
-* SessionForm
+* SignupSessionForm
 
 
 ### Feed
