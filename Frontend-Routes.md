@@ -5,12 +5,14 @@
 * _main container_
 
 
-- [ ] `/login` Login Container
+- [ ] `/login` Login page
+* _login container (session)_
 * _login form (session)_
 
 
-- [ ] `/signup` Signup Container 
-* _sign up form (user)_
+- [ ] `/signup` Signup page
+* _signup container (session)_
+* _login form (session)_
 
 
 ### Feed
