@@ -23,25 +23,25 @@
 - [ ] `/questions/new` QuestionForm Container
 
 
-- [ ] `/question/:questionId` QuestionShow Container
+- [ ] `/question/:question_id` QuestionShow Container
 * _AnswerIndexContainer_
 * _AnswerIndexItemContainer_
 * _AnswerIndexItemCommentFormContainer_
 
 
-- [ ] `/questions/:questionId/edit` QuestionForm Container 
+- [ ] `/questions/:question_id/edit` QuestionForm Container 
 
 
 ### Answer
 - [ ] `/answers/new` AnswerForm Container 
 
 
-- [ ] `/answers/:answerId/edit` Answer Form Container
+- [ ] `/answers/:answer_id/edit` Answer Form Container
 
 
 ### Profile
-- [ ] `/users/:userId` Profile Component
+- [ ] `/users/:user_id` Profile Component
 
 
-- [ ] `/users/:userId/edit` Profile Container
+- [ ] `/users/:user_id/edit` Profile Container
 * _ProfileForm_
