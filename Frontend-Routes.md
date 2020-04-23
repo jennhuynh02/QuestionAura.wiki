@@ -19,12 +19,12 @@
 ### Feed
 - [ ] `/dashboard` Dashboard/Homepage
 
-* - [ ] `/questions/index`  -Question(s)
-* - [ ] `/question/:question_id`  -Question
- * - [ ] _answers index_   -answers
- * - [ ] _answers index item container_  -answer
- * - [ ] _answers index item comments container_  -comments
- * - [ ] _answers index item comments form_  -comment form
+* - [ ] `/questions/index
+* - [ ] `/question/:question_id`
+ * - [ ] _answers index_
+ * - [ ] _answers index item container_
+ * - [ ] _answers index item comments container_
+ * - [ ] _answers index item comments form_ 
 
 
 
