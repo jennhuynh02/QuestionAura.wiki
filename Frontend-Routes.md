@@ -19,7 +19,7 @@
 ### Feed
 - [ ] `/dashboard` Dashboard/Homepage
 
-* - [ ] `/questions/index`\ -questions
+* - [ ] `/questions/index` \ -questions
 * - [ ] `/question/:question_id`\ -question
  * - [ ] _Answers Index_ -answers\
  * - [ ] _Answers Index Item Container_\ -answer
