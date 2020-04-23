@@ -19,8 +19,8 @@
 ### Feed
 - [ ] `/dashboard` Dashboard/Homepage
 
-* - [ ] `/questions/index`. -questions
-* - [ ] `/question/:question_id`  -question
+* - [ ] `/questions/index`. -Question(s)
+* - [ ] `/question/:question_id`  -Question
  * - [ ] _Answers Index_   -answers
  * - [ ] _Answers Index Item Container_  -answer
  * - [ ] _Answers Index Item Comments Container_  -comments
