@@ -12,7 +12,7 @@
 
 - [ ] `/signup` Signup page
 * _signup container (session)_
-* _login form (session)_
+* session form (session)_
 
 
 ### Feed
