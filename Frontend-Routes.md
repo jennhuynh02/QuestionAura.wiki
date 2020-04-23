@@ -48,4 +48,4 @@
 
 
 - [ ] `/users/:user_id/edit` Profile Container
-* _profile form_
+* _profile edit form_
