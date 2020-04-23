@@ -5,11 +5,11 @@
 
 
 - [ ] Login Container `/login`
-_* LoginSessionForm_
+* _LoginSessionForm_
 
 
 - [ ] Signup Container `/signup`
-_* SignupSessionForm_
+* _SignupSessionForm_
 
 
 ### Feed
