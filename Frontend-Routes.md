@@ -1,7 +1,7 @@
 # Routes
 
 ### Main
-- [ ] `/` Navigation Bar Container 
+- [ ] `/` - navigation bar
 
 
 - [ ] `/login` Login Container
