@@ -16,7 +16,13 @@
 
 
 ### Feed
-- [ ] `/dashboard` Dashboard Container
+- [ ] `/dashboard` Dashboard
+
+
+- [ ] `/question/:question_id` QuestionShow Container
+* _AnswerIndexContainer_
+* _AnswerIndexItemContainer_
+* _AnswerIndexItemCommentFormContainer_
 
 
 * - [ ] `/questions/index` Questions Container
@@ -24,12 +30,6 @@
 
 ### Question
 - [ ] `/questions/new` QuestionForm Container
-
-
-- [ ] `/question/:question_id` QuestionShow Container
-* _AnswerIndexContainer_
-* _AnswerIndexItemContainer_
-* _AnswerIndexItemCommentFormContainer_
 
 
 - [ ] `/questions/:question_id/edit` QuestionForm Container 
