@@ -36,7 +36,7 @@
 
 
 ### Profile
-- [ ] `/users/:userId` Profile Container
+- [ ] `/users/:userId` Profile Component
 
 
-- [ ] `/users/:userId/edit` ProfileForm Container
+- [ ] `/users/:userId/edit` Profile Form Container
