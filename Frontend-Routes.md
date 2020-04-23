@@ -47,5 +47,6 @@
 * _profile component_
 
 
-- [ ] `/users/:user_id/edit` Profile Container
+- [ ] `/users/:user_id/edit` Edit profile information
+* _profile container_
 * _profile edit form_
