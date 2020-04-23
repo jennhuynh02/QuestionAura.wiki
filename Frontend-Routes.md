@@ -1,15 +1,15 @@
 # Routes
 
 ### Main
-- [ ] `/` - navigation bar
+- [ ] `/` - Navigation bar
 
 
 - [ ] `/login` Login Container
-* _LoginSessionForm_
+* _login form (session)_
 
 
 - [ ] `/signup` Signup Container 
-* _SignupSessionForm_
+* _sign up form (user)_
 
 
 ### Feed
