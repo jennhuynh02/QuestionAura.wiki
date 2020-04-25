@@ -15,17 +15,17 @@
 ### Question
 - [ ] `/questions/index` - All questions
 
-- [ ] `/questions/new` - Ask a question
+- [ ] `/questions/new` - Question form
 
 - [ ] `/question/:questionId` - View a question
 
-- [ ] `/questions/:questionId/edit` Question
+- [ ] `/questions/:questionId/edit` - Edit question form
 
 
 ### Answer
 - [ ] `/answers/new` - Answer form
 
-- [ ] `/answers/:answerId/edit` - Edit answer
+- [ ] `/answers/:answerId/edit` - Edit answer form
 
 
 ### Profile
