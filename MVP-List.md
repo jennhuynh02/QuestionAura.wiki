@@ -1,34 +1,34 @@
-## Question Aura, a Quora clone, is a forum-like application that allows users to ask questions and respond to other users' questions.
+# Question Aura, a Quora clone, is a forum-like application that allows users to ask questions and respond to other users' questions.
 
-# Features:
+## Features:
 
-## 1. Users
+### 1. Users
 - [ ] Users can sign up, sign in, and logout.
 - [ ] Guest/demo login.
 
-## 2. README
+### 2. README
 - [ ] A production README which explains how to download and utilize the application.
 
-## 3. Hosted on Heroku
+### 3. Hosted on Heroku
 - [ ] Link will be provided on the Wiki home page.
 
-## 4. Questions
+### 4. Questions
 - [ ] Logged in users can create, edit, and delete questions.
 - [ ] Asker will not be able to answer own question.
 
-## 5. Answers/comments on answers
+### 5. Answers/comments on answers
 - [ ] Logged in users can answer questions, as well as edit/delete their response.
 - [ ] Logged in users can leave comments on answers, as well as edit/delete their response.
 
-## 6. Search Questions
+### 6. Search Questions
 - [ ] Users can search for related questions/answers using a search bar.
 - [ ] Users can search for topics(categories) and posts with defined hashtags.
 
-## 7. Topics/Tags
+### 7. Topics/Tags
 - [ ] Categories will display related questions and answers.
 - [ ] Users have a private dashboard populated with answers to categories they follow.
 
 
-## * Bonus: 
+### * Bonus: 
 - [ ] Upvotes, order questions by popularity
 - [ ] Replies to comments
