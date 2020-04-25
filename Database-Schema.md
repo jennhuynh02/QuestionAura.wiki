@@ -23,7 +23,6 @@ This is our schema:
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * `author_id` references users
-* index on `[:author_id, :title_id], index: true`
 * belongs_to user
 * has_many answers
 * belongs_to topic
@@ -39,8 +38,6 @@ This is our schema:
 | `updated_at`      | datetime      | not null                |
 * `responder_id` references `users`
 * `question_id` references `questions`
-* index on `[:question_id, :id], index: true`
-* index on `[:responder_id, :id], index: true`
 * belongs_to question
 * belongs_to user
 
@@ -49,7 +46,10 @@ This is our schema:
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
+| `topic_id`        | integer       | not null, primary key   |
+| `question_id`     | integer       | not null, primary key   |
 | `tag`             | string        | not null, unique        |
+* self joins table
 * has_many questions
 
 
