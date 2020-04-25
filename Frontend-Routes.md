@@ -1,18 +1,11 @@
 # Frontend Routes
 
 ### Main
-- [ ] `/` - Navigation bar
-* _main container_
-
+- [ ] `/` - App & Navigation bar
 
 - [ ] `/login` Login page
-* _login session (container)_
-* _login form (component)_
-
 
 - [ ] `/signup` Signup page
-* _signup session (container)_
-* _session form (component)_
 
 
 ### Feed
@@ -20,11 +13,6 @@
 
 * - [ ] `/questions/index`
 * - [ ] `/question/:questionId`
- * - [ ] _answers index_
- * - [ ] _answers index item container_
- * - [ ] _answers index item comments container_
- * - [ ] _answers index item comments form_ 
-
 
 
 ### Question
