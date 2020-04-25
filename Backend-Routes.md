@@ -1,4 +1,4 @@
-# HTML
+# HTML Endpoints
 
 ### `html`
 - [ ] `GET /` - root (static_pages#root)
@@ -20,5 +20,10 @@
 - [ ] `DELETE /api/questions/question_id` - delete question (api/questions#destroy)
 
 ### `answers`
+- [ ] `GET /api/answer` - show all answers (api/answers#index)
+- [ ] `POST /api/answers` - new answer to question (api/answers#create)
+- [ ] `GET /api/answers/answer_id` - show a posted answer (api/answers#show)
+- [ ] `PATCH /api/answers/answer_id` - edit answer (api/answers#update)
+- [ ] `DELETE /api/answers/answer_id` - delete answer (api/answers#destroy)
 
 ### `comments`
