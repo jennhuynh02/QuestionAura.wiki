@@ -1,7 +1,7 @@
 # API Endpoints
 
 ### `html`
-* `GET /` - root
+- [ ] `GET /` - root
 
 ### `users`
 
