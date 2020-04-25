@@ -1,6 +1,6 @@
 # Welcome to the QuestionAura wiki!
 
-- [ ] Link to live webpage available soon! 
+- [ ] Link to live webpage: will be available soon! 
 
 ## Question Aura Design Documents:
 
