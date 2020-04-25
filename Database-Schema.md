@@ -46,10 +46,7 @@ This is our schema:
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
-| `topic_id`        | integer       | not null, primary key   |
-| `question_id`     | integer       | not null, primary key   |
-| `tag`             | string        | not null, unique        |
-* self joins table
+| `name`            | string        | not null, unique        |
 * has_many questions
 
 
