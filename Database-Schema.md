@@ -19,7 +19,7 @@ This is our schema:
 | `author_id`       | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* `author_id` references users
+* `author_id` references `users` table
 * belongs_to user
 * has_many answers
 * belongs_to topic
@@ -33,8 +33,8 @@ This is our schema:
 | `responder_id`    | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* `responder_id` references `users`
-* `question_id` references `questions`
+* `responder_id` references `users` table
+* `question_id` references `questions` table
 * belongs_to question
 * belongs_to user
 
