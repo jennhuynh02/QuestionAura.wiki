@@ -29,17 +29,9 @@
 
 ### Profile
 - [ ] `/users/:userId` Profile page
-* _user show page_
-
 
 - [ ] `/users/:userId/questions` User's questions
-* _user show page (including all questions posted)_
-
 
 - [ ] `/users/:userId/answers` User's answers
-* _user show page (including all answers to other users' questions)_
-
 
 - [ ] `/users/:userId/edit` Edit profile information
-* _profile container_
-* _profile edit form_
