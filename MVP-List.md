@@ -12,7 +12,7 @@
 
 ## 4. Questions
 - [ ] Logged in users can create, edit, and delete questions.
-- [ ] Other users can respond to this question, except for the author of the question.
+- [ ] Asker will not be able to answer own question.
 
 ## 5. Answers/comments on answers
 - [ ] Logged in users can answer questions, as well as edit/delete their response.
@@ -24,8 +24,6 @@
 
 ## 7. Topics/Tags
 - [ ] Categories will display related questions and answers.
-- [ ] Users can follow topics(categories) and posts with defined hashtags.
-- [ ] Users can follow questions to view answers given by other users.
 - [ ] Users have a private dashboard populated with answers to categories they follow.
 
 
