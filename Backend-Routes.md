@@ -1,7 +1,7 @@
 # API Endpoints
 
 ### `html`
-- [ ] `GET /` - root static_pages#root
+- [ ] `GET /` - root (static_pages#root)
 
 ### `users`
 
