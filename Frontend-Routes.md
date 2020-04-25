@@ -10,7 +10,7 @@
 - [ ] `/dashboard` - Dashboard/Homepage/Feed
 
 
-### Question
+### Questions
 - [ ] `/questions` - All questions
 
 - [ ] `/questions/new` - Question form
@@ -20,7 +20,7 @@
 - [ ] `/questions/:questionId/edit` - Edit question form
 
 
-### Answer
+### Answers
 - [ ] `/answers/new` - Answer form
 
 - [ ] `/answers/:answerId` - View answer
@@ -28,7 +28,7 @@
 - [ ] `/answers/:answerId/edit` - Edit answer form
 
 
-### Profile
+### User Profile
 - [ ] `/users/:userId` - Profile page
 
 - [ ] `/users/:userId/edit` - Edit user's profile information
