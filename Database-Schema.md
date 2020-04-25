@@ -37,6 +37,22 @@
 * `question_id` references `questions` table
 * belongs_to question
 * belongs_to user
+* has_many comments
+
+
+## **`comments`**
+| Column Name       | Data Type     | Details                 |
+| ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
+| `answer_id`       | integer       | not null,indexed,foreign key |
+| `body`            | text          | not null                |
+| `commenter_id`    | integer       | not null,indexed,foreign key |
+| `created_at`      | datetime      | not null                |
+| `updated_at`      | datetime      | not null                |
+* `commenter_id` references `users` table
+* `answer_id` references `answers` table
+* belongs_to answer
+* belongs_to user
 
 
 ## **`topics`**
