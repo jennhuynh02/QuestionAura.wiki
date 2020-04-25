@@ -2,7 +2,7 @@
 
 ## Features:
 
-### 1. Users (0.5 days)
+### 1. Users (2 days)
 - [ ] Users can sign up, sign in, and logout.
 - [ ] Guest/demo login button.
 
@@ -24,7 +24,7 @@
 - [ ] Users can search for related questions/answers using a search bar.
 - [ ] Users can search for topics(categories) and posts with defined hashtags.
 
-### 7. Topics/Tags (2.5 days)
+### 7. Topics/Tags (2 days)
 - [ ] Categories will display related questions and answers.
 - [ ] Users have a private dashboard populated with answers to categories they follow.
 
