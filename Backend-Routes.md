@@ -16,8 +16,8 @@
 - [ ] `GET /api/questions` - show all questions (api/questions#index)
 - [ ] `POST /api/questions` - ask a new question (api/questions#create)
 - [ ] `GET /api/questions/question_id` - show a posted question (api/questions#show)
-- [ ] `PATCH /api/questions/question_id` - edit a posted question (api/questions#update)
-- [ ] `DELETE /api/questions/question_id` - delete a posted question (api/questions#destroy)
+- [ ] `PATCH /api/questions/question_id` - edit question (api/questions#update)
+- [ ] `DELETE /api/questions/question_id` - delete question (api/questions#destroy)
 
 ### `answers`
 
