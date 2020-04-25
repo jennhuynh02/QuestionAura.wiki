@@ -6,10 +6,10 @@
 - [ ] Users can sign up, sign in, and logout.
 - [ ] Guest/demo login.
 
-### 2. README
+### 2. README (0.5 days)
 - [ ] A production README which explains how to download and utilize the application.
 
-### 3. Hosted on Heroku
+### 3. Hosted on Heroku (0.5 days)
 - [ ] Link will be provided on the Wiki home page.
 
 ### 4. Questions
