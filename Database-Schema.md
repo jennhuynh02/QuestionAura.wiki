@@ -7,9 +7,6 @@ This is our schema:
 | `username`        | string        | not null,indexed,unique |
 | `password_digest` | string        | not null                |
 | `session_token`   | string        | not null,indexed,unique |
-* index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
 * has_many questions
 * has_many answers
 
@@ -46,8 +43,8 @@ This is our schema:
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
-| `name`            | string        | not null, unique        |
-* index on `name, unique: true`
+| `name`            | string        | not null,indexed,unique        |
+
 * has_many questions
 
 
