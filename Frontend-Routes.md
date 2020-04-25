@@ -17,17 +17,12 @@
 
 ### Question
 - [ ] `/questions/new` Ask a question
-* _question container (createQuestion action)_
-* _question form (component)_
 
 - [ ] `/questions/:questionId/edit` QuestionForm Container 
 
 
 ### Answer
 - [ ] `/answers/new` Answer a question
-* _answer container (answerQuestion action)_
-* _answer form (component)_
-
 
 - [ ] `/answers/:answerId/edit` Answer Form Container
 
