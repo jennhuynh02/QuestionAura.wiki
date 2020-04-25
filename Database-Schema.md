@@ -1,6 +1,6 @@
 # Schema
 
-# **`users`**
+## **`users`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
@@ -10,7 +10,7 @@
 * has_many questions
 * has_many answers
 
-# **`questions`**
+## **`questions`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
@@ -24,7 +24,7 @@
 * has_many answers
 * belongs_to topic
 
-# **`answers`**
+## **`answers`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
@@ -39,7 +39,7 @@
 * belongs_to user
 
 
-# **`topics`**
+## **`topics`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
@@ -49,7 +49,7 @@
 
 
 # BONUS SCHEMAS:
-# **`response_shares`**
+## **`response_shares`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
@@ -63,7 +63,7 @@
 * index on `[:responder_id, :title_id], index: true`
 
 
-# **`upvotes`**
+## **`upvotes`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
@@ -74,7 +74,7 @@
 * index on `[:response_id, :viewer_id], index: true`
 
 
-# **`downvotes`**
+## **`downvotes`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
@@ -87,7 +87,7 @@
 * polymorphic table to downvote both: questions and responses
 
 
-# **`follows`**
+## **`follows`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
