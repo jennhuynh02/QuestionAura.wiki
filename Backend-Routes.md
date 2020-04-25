@@ -1,5 +1,8 @@
 # API Endpoints
 
+### `html`
+* `GET /` - root
+
 ### `users`
 
 ### `session`
