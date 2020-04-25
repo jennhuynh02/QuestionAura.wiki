@@ -1,4 +1,4 @@
-This is our schema:
+# Schema
 
 # **`users`**
 | Column Name       | Data Type     | Details                 |
@@ -48,7 +48,7 @@ This is our schema:
 * has_many questions
 
 
-BONUS SCHEMAS:
+# BONUS SCHEMAS:
 # **`response_shares`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
