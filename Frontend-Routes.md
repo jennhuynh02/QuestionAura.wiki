@@ -7,9 +7,7 @@
 
 - [ ] `/signup` - Signup form
 
-
-### Feed
-- [ ] `/dashboard` - Dashboard/Homepage
+- [ ] `/dashboard` - Dashboard/Homepage/Feed
 
 
 ### Question
