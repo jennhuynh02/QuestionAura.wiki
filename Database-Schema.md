@@ -47,6 +47,7 @@ This is our schema:
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
 | `name`            | string        | not null, unique        |
+* index on `name, unique: true`
 * has_many questions
 
 
