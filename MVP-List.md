@@ -2,7 +2,7 @@
 
 ## 1. Users
 - [ ] Users can sign up, sign in, and logout.
-- [ ] Users have a public profile page that can be viewed by other users.
+- [ ] Guest/demo login.
 
 ## 2. README
 - [ ] A production README which explains how to download and utilize the application.
