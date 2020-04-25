@@ -16,7 +16,7 @@
 
 ## Answers
 - [ ] `/answers/new` - Answer form
-- [ ] `/answers/:answerId` - View answer
+- [ ] `/answers/:answerId` - View an answer
 - [ ] `/answers/:answerId/edit` - Edit answer form
 
 
