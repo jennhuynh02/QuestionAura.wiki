@@ -8,7 +8,7 @@
 - [ ] A production README which explains how to download and utilize the application.
 
 ## 3. Hosted on Heroku
-- [ ] A production README which explains how to download and utilize the application.
+- [ ] Link will be provided on the Wiki home page.
 
 ## 4. Questions
 - [ ] Logged in users can create, edit, and delete questions.
