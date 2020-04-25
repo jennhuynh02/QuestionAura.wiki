@@ -4,7 +4,7 @@
 - [ ] `GET /` - root (static_pages#root)
 
 ### `users`
-- [ ] `POST /api/user` - root (api/user#root)
+- [ ] `POST /api/user` - root (api/user#create)
 
 ### `session`
 
