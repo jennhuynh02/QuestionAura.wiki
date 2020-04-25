@@ -13,7 +13,7 @@
 - [ ] Link will be provided on the Wiki home page.
 
 ### 4. Questions (2 days)
-- [ ] Logged in users can **create, read, update, and delete** questions. **CRUD**
+- [ ] Logged in users can **CRUD:  create, read, update, and delete** questions. 
 - [ ] Asker will not be able to answer own question.
 
 ### 5. Answers/comments on answers (2 days)
