@@ -1,5 +1,5 @@
 ## Initial Sample State:
-- [ ] Work in progress.
+- [ ] To be completed...
 ```
 {
   entities: {
