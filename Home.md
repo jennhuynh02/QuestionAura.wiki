@@ -7,7 +7,7 @@
 * [MVP List](https://github.com/jennhuynh02/QuestionAura/wiki/MVP-List)
 
 
-* [Database Schema](https://github.com/jennhuynh02/QuestionAura/wiki/Schema)
+* [Database Schema](https://github.com/jennhuynh02/QuestionAura/wiki/Database-Schema)
 
 
 * [Sample State](https://github.com/jennhuynh02/QuestionAura/wiki/Sample-State)
