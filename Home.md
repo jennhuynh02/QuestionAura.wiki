@@ -1,6 +1,6 @@
 # Welcome to the QuestionAura wiki!
 
-**Link to page:  coming soon! **
+**Link to live webpage:  coming soon! **
 
 ## Question Aura Design Documents:
 
