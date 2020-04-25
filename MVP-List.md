@@ -1,6 +1,6 @@
-# Question Aura, a Quora clone, is a forum-like application that allows users to ask questions and respond to other users' questions.
+## Question Aura, a Quora clone, is a forum-like application that allows users to ask questions and respond to other users' questions.
 
-## Features:
+# Features:
 
 ## 1. Users
 - [ ] Users can sign up, sign in, and logout.
