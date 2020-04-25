@@ -14,6 +14,7 @@
 
 ### `questions`
 - [ ] `POST /api/questions` - (api/questions#create)
+- [ ] `GET /api/questions/question_id` - (api/questions#show)
 - [ ] `UPDATE /api/questions/question_id` - (api/questions#update)
 - [ ] `DELETE /api/questions/question_id` - (api/questions#destroy)
 
