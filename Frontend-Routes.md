@@ -18,13 +18,13 @@
 ### Question
 - [ ] `/questions/new` - Ask a question
 
-- [ ] `/questions/:questionId/edit` QuestionForm Container 
+- [ ] `/questions/:questionId/edit` Question
 
 
 ### Answer
 - [ ] `/answers/new` - Answer a question
 
-- [ ] `/answers/:answerId/edit` - Answer Form Container
+- [ ] `/answers/:answerId/edit` - Answer
 
 
 ### Profile
