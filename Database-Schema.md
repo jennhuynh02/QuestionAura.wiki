@@ -33,7 +33,7 @@ This is our schema:
 | `id`              | integer       | not null, primary key   |
 | `question_id`     | integer       | not null,indexed,foreign key |
 | `body`            | text          | not null                |
-| `responder_id`    | string        | not null,indexed,foreign key |
+| `responder_id`    | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * `responder_id` references `users`
