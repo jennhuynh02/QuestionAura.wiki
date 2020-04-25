@@ -4,7 +4,7 @@
 
 ### 1. Users (0.5 days)
 - [ ] Users can sign up, sign in, and logout.
-- [ ] Guest/demo login.
+- [ ] Guest/demo login button.
 
 ### 2. README (0.5 days)
 - [ ] A production README which explains how to download and utilize the application.
