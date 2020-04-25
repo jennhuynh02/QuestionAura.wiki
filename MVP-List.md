@@ -2,8 +2,7 @@
 
 ## Features:
 
-### 1. Users
-_.05 days_
+### 1. Users _.05 days_
 - [ ] Users can sign up, sign in, and logout.
 - [ ] Guest/demo login.
 
