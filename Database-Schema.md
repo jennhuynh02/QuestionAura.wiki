@@ -5,13 +5,13 @@ This is our schema:
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
 | `username`        | string        | not null,indexed,unique |
-| `email`           | string        | not null,indexed,unique |
 | `password_digest` | string        | not null                |
 | `session_token`   | string        | not null,indexed,unique |
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-
+* has_many questions
+* has_many answers
 
 # **`questions`**
 | Column Name       | Data Type     | Details                 |
@@ -24,7 +24,9 @@ This is our schema:
 | `updated_at`      | datetime      | not null                |
 * `author_id` references users
 * index on `[:author_id, :title_id], index: true`
-
+* belongs_to user
+* has_many answers
+* belongs_to topic
 
 # **`answers`**
 | Column Name       | Data Type     | Details                 |
@@ -39,13 +41,16 @@ This is our schema:
 * `question_id` references `questions`
 * index on `[:question_id, :id], index: true`
 * index on `[:responder_id, :id], index: true`
+* belongs_to question
+* belongs_to user
 
 
 # **`topics`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
-| `name`            | string        | not null, unique        |
+| `tag`             | string        | not null, unique        |
+* has_many questions
 
 
 BONUS SCHEMAS:
