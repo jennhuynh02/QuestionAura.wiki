@@ -2,7 +2,8 @@
 
 ## Features:
 
-### 1. Users (0.5 days)
+### 1. Users 
+Estimated time for completion:  (0.5 days)
 - [ ] Users can sign up, sign in, and logout.
 - [ ] Guest/demo login.
 
