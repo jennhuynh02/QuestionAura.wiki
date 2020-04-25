@@ -1,6 +1,6 @@
 # Frontend Routes
 
-### Main
+### **Main**
 - [ ] `/` - App & Navigation bar
 
 - [ ] `/login` - Login form
@@ -10,7 +10,7 @@
 - [ ] `/dashboard` - Dashboard/Homepage/Feed
 
 
-### Questions
+### **Questions**
 - [ ] `/questions` - All questions
 
 - [ ] `/questions/new` - Question form
@@ -20,7 +20,7 @@
 - [ ] `/questions/:questionId/edit` - Edit question form
 
 
-### Answers
+### **Answers**
 - [ ] `/answers/new` - Answer form
 
 - [ ] `/answers/:answerId` - View answer
@@ -28,7 +28,7 @@
 - [ ] `/answers/:answerId/edit` - Edit answer form
 
 
-### User Profile
+### **User Profile**
 - [ ] `/users/:userId` - Profile page
 
 - [ ] `/users/:userId/edit` - Edit user's profile information
@@ -38,7 +38,7 @@
 - [ ] `/users/:userId/answers` - User's answers
 
 
-### Topics
+### **Topics**
 - [ ] `/topics` - All topics
 
 - [ ] `/topics/:topicId` - Show topic search
