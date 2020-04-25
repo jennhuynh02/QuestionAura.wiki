@@ -11,7 +11,7 @@
 
 
 ### Question
-- [ ] `/questions/index` - All questions
+- [ ] `/questions` - All questions
 
 - [ ] `/questions/new` - Question form
 
@@ -36,3 +36,9 @@
 - [ ] `/users/:userId/questions` - User's questions
 
 - [ ] `/users/:userId/answers` - User's answers
+
+
+### Topics
+- [ ] `/topics` - All topics
+
+- [ ] `/topics/:topicId` - Show topic search
