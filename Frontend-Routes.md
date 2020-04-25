@@ -31,8 +31,8 @@
 ### Profile
 - [ ] `/users/:userId` - Profile page
 
+- [ ] `/users/:userId/edit` - Edit user's profile information
+
 - [ ] `/users/:userId/questions` - User's questions
 
 - [ ] `/users/:userId/answers` - User's answers
-
-- [ ] `/users/:userId/edit` - Edit user's profile information
