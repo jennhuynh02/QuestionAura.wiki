@@ -48,7 +48,7 @@
 * has_many questions
 
 
-# BONUS SCHEMAS:
+# Bonus Schemas:
 ## **`response_shares`**
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
