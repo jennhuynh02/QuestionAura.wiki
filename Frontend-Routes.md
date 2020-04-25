@@ -3,28 +3,29 @@
 ### Main
 - [ ] `/` - App & Navigation bar
 
-- [ ] `/login` - Login page
+- [ ] `/login` - Login form
 
-- [ ] `/signup` - Signup page
+- [ ] `/signup` - Signup form
 
 
 ### Feed
 - [ ] `/dashboard` - Dashboard/Homepage
 
-* - [ ] `/questions/index`
-* - [ ] `/question/:questionId`
-
 
 ### Question
+- [ ] `/questions/index` - All questions
+
 - [ ] `/questions/new` - Ask a question
+
+- [ ] `/question/:questionId` - View a question
 
 - [ ] `/questions/:questionId/edit` Question
 
 
 ### Answer
-- [ ] `/answers/new` - Answer a question
+- [ ] `/answers/new` - Answer form
 
-- [ ] `/answers/:answerId/edit` - Answer
+- [ ] `/answers/:answerId/edit` - Edit answer
 
 
 ### Profile
@@ -34,4 +35,4 @@
 
 - [ ] `/users/:userId/answers` - User's answers
 
-- [ ] `/users/:userId/edit` - Edit profile information
+- [ ] `/users/:userId/edit` - Edit user's profile information
