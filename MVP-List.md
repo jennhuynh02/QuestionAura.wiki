@@ -16,7 +16,7 @@
 
 ## 5. Answers/comments on answers
 - [ ] Logged in users can answer questions, as well as edit/delete their response.
-- [ ] Logged in users can respond to answers with comments, as well as edit/delete their own.
+- [ ] Logged in users can leave comments on answers, as well as edit/delete their response.
 
 ## 6. Search Questions
 - [ ] Users can search for related questions/answers using a search bar.
