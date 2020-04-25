@@ -27,5 +27,6 @@
 - [ ] Users have a private dashboard populated with answers to categories they follow.
 
 
-## * Bonus: Upvotes, order questions by popularity
-## * Bonus: Replies to comments
+## * Bonus: 
+- [ ] Upvotes, order questions by popularity
+- [ ] Replies to comments
