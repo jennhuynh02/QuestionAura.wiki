@@ -1,11 +1,11 @@
 # API Endpoints
 
-users
+### `users`
 
-session
+### `session`
 
-questions
+### `questions`
 
-answers
+### `answers`
 
-comments
+### `comments`
