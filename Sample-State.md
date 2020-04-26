@@ -7,80 +7,80 @@
       72: {
         id: 72,
         username: "isaacstein",
-        authoredQuestionIds: [1,2],
+        authoredQuestionIds: [10,20],
         authoredAnswerIds: [2],
         authoredCommentIds: [2],
       },
-      2: {
+      82: {
         id: 2,
         username: "allthewayne",
-        authoredQuestionIds: [3],
+        authoredQuestionIds: [30],
         authoredAnswerIds: [3],
         authoredCommentIds: [1],
       },
-      3: {
+      92: {
         id: 3,
         username: "jayjames",
-        authoredQuestionIds: [4,5],
+        authoredQuestionIds: [40,50],
         authoredAnswerIds: [1],
         authoredCommentIds: [],
       }
     },
     questions: {
-      1: {
-        id: 1,
+      10: {
+        id: 10,
         title: "What's the best strategy for becoming a Leet-codeist?",
         body: "I want to improve my skills in coding algorithms.",
         topicId: 1,
         askerId: 72,        
       },
-      2: {
-        id: 2,
+      20: {
+        id: 20,
         username: "What was your experience like at App Academy?  Did you end up finding a job?",
         body: "I currently attend App Academy and am curious to know other people's experience and how AA has changed their life.",
         topicId: 2,
         askerId: 72,
       },
-      3: {
-        id: 3,
+      30: {
+        id: 30,
         username: "What are some of the best tech companies to work for?",
         body: "In terms of: culture, room for growth, salary, perks, etc.",
         topicId: 3,
-        askerId: 2,
+        askerId: 82,
       },
-      4: {
-        id: 4,
+      40: {
+        id: 40,
         username: "How do I help myself understand recursions.?",
         body: "I'm struggling to visualize how this process works.",
         topicId: 1,
-        askerId: 3,
+        askerId: 92,
       },
-      5: {
-        id: 5,
+      50: {
+        id: 50,
         username: "What are useful websites/applications for finance?",
         body: "I'm looking for tools for investing and managing my finances.",
         topicId: 4,
-        askerId: 3,
+        askerId: 92,
       }
     },
     answers: {
       1: {
         id: 1,
-        questionId: 1,
+        questionId: 10,
         body: "Practice makes perfect. To get good at Leet code, you should start working on the easy ones until you are prepared for the medium and hard questions.  Overtime, you will become familiar with your high level and low level strategies for solving algorithmic coding problems.",
-        responderId: 3,        
+        responderId: 92,        
       },
       2: {
         id: 2,
-        questionId: 2,
+        questionId: 20,
         body: "App Academy was a very intense and rewarding experience.  I learned how to code in Ruby and Javascript, as well as learn concepts like the Big O.  I've made a lot of great friends and learned a lot while I was in the program.  I would highly recommend this program to anyone who is serious about learning to code and becoming a programmer.",
         responderId: 72,        
       },
       3: {
         id: 3,
-        questionId: 3,
+        questionId: 30,
         body: "A good strategy for undering recursions is to draw out each stack frame of the recursive problem/solution.  Doing so will help you understand that value that is being returned at each recursive step.",
-        responderId: 2,        
+        responderId: 82,        
       },
     },
     comments: {
@@ -88,7 +88,7 @@
         id: 1,
         answerId: 1,
         body: "I have found that with more practice, I have become a lot better at solving the more complex LeetCode problems."
-        commenterId: 2,        
+        commenterId: 82,        
       },
       2: {
         id: 2,
