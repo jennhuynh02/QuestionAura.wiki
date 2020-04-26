@@ -2,7 +2,7 @@
 - [ ] To be reviewed...
 ***
 
-```
+```javascript
 {
   entities: {
     users: {
