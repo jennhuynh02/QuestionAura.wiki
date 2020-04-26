@@ -85,13 +85,13 @@
     },
     comments: {
       11: {
-        id: 1,
+        id: 11,
         answerId: 101,
         body: "I have found that with more practice, I have become a lot better at solving the more complex LeetCode problems."
         commenterId: 82,        
       },
       22: {
-        id: 2,
+        id: 22,
         answerId: 303,
         body: "This is a very good strategy for understanding recursions.  In addition to this, I was also very sure to think very hard about the return value of my base case.  This is crucial to successfully solving problems recursively."
         commenterId: 72,        
