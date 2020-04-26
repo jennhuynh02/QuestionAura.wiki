@@ -93,7 +93,7 @@
       2: {
         id: 2,
         answerId: 3,
-        body: "This is a very good strategy for understanding recursions.  In addition to this, I also was sure to think very hard about the return value at my base case.  This is crucial to successfully solving problems recursively."
+        body: "This is a very good strategy for understanding recursions.  In addition to this, I was also very sure to think very hard about the return value of my base case.  This is crucial to successfully solving problems recursively."
         commenterId: 1,        
       },
     },
