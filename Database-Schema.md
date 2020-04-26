@@ -16,10 +16,10 @@
 | `id`              | integer       | not null, primary key   |
 | `title`           | string        | not null                |
 | `body`            | text          | not null                |
-| `author_id`       | integer       | not null,indexed,foreign key |
+| `asker_id`       | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* `author_id` references `users` table
+* `asker_id` references `users` table
 * belongs_to user
 * has_many answers
 * belongs_to topic
