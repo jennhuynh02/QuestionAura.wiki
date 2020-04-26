@@ -1,5 +1,6 @@
 ## Initial Sample State:
-- [ ] To be completed...
+- [ ] To be reviewed...
+```
 {
   entities: {
     users: {
@@ -125,4 +126,4 @@
     comment: ["Please type out comment before submitting"]
     },
     session: { currentUserId: 3 }
-} 
+} ```
