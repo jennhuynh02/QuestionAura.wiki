@@ -1,6 +1,5 @@
 ## Initial Sample State:
 - [ ] To be completed...
-```
 {
   entities: {
     users: {
@@ -8,14 +7,14 @@
         id: 1,
         username: "isaacstein",
         authoredQuestionIds: [1,2],
-        authoredAnswerIds: [],
-        authoredCommentIds: [],
+        authoredAnswerIds: [1],
+        authoredCommentIds: [2],
       },
       2: {
         id: 2,
         username: "allthewayne",
         authoredQuestionIds: [3],
-        authoredAnswerIds: [],
+        authoredAnswerIds: [3],
         authoredCommentIds: [1],
       },
       3: {
@@ -50,8 +49,8 @@
       },
       4: {
         id: 4,
-        username: "What programming languages are important to know?",
-        body: "I'm currently learning Ruby and Javascript and am wondering if there are any other languages I should learn (python, C, etc,).",
+        username: "How do I help myself understand recursions.?",
+        body: "I'm struggling to visualize how this process works.",
         topicId: 1,
         askerId: 3,
       },
@@ -69,7 +68,19 @@
         questionId: 1,
         body: "Practice makes perfect. To get good at Leet code, you should start working on the easy ones until you are prepared for the medium and hard questions.  Overtime, you will become familiar with your high level and low level strategies for solving algorithmic coding problems.",
         responderId: 3,        
-      }
+      },
+      2: {
+        id: 2,
+        questionId: 2,
+        body: "App Academy was a very intense and rewarding experience.  I learned how to code in Ruby and Javascript, as well as learn concepts like the Big O.  I've made a lot of great friends and learned a lot while I was in the program.  I would highly recommend this program to anyone who is serious about learning to code and becoming a programmer.",
+        responderId: 1,        
+      },
+      3: {
+        id: 3,
+        questionId: 3,
+        body: "A good strategy for undering recursions is to draw out each stack frame of the recursive problem/solution.  Doing so will help you understand that value that is being returned at each recursive step.",
+        responderId: 2,        
+      },
     },
     comments: {
       1: {
@@ -77,7 +88,13 @@
         answerId: 1,
         body: "I have found that with more practice, I have become a lot better at solving the more complex LeetCode problems."
         commenterId: 2,        
-      }
+      },
+      2: {
+        id: 2,
+        answerId: 3,
+        body: "This is a very good strategy for understanding recursions.  In addition to this, I also was sure to think very hard about the return value at my base case.  This is crucial to successfully solving problems recursively."
+        commenterId: 1,        
+      },
     },
     topics: {
       1: {
@@ -102,6 +119,10 @@
     },
     errors: {
     login: ["Incorrect username/password combination"],
+    signup: ["Please choose another username and a secure password (minumum length: 6 characters)"],
+    question: ["Title and/or body must be filled"],
+    answer: ["Response must not be blank"],
+    comment: ["Please type out comment before submitting"]
     },
     session: { currentUserId: 3 }
 } 
