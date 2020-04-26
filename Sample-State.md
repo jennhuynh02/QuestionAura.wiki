@@ -1,6 +1,6 @@
 ## Initial Sample State:
 - [ ] To be reviewed...
-```
+```javascript...```
 {
   entities: {
     users: {
