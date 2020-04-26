@@ -8,21 +8,21 @@
         id: 72,
         username: "isaacstein",
         authoredQuestionIds: [10,20],
-        authoredAnswerIds: [2],
-        authoredCommentIds: [2],
+        authoredAnswerIds: [202],
+        authoredCommentIds: [22],
       },
       82: {
         id: 2,
         username: "allthewayne",
         authoredQuestionIds: [30],
-        authoredAnswerIds: [3],
-        authoredCommentIds: [1],
+        authoredAnswerIds: [303],
+        authoredCommentIds: [11],
       },
       92: {
         id: 3,
         username: "jayjames",
         authoredQuestionIds: [40,50],
-        authoredAnswerIds: [1],
+        authoredAnswerIds: [101],
         authoredCommentIds: [],
       }
     },
@@ -64,35 +64,35 @@
       }
     },
     answers: {
-      1: {
-        id: 1,
+      101: {
+        id: 101,
         questionId: 10,
         body: "Practice makes perfect. To get good at Leet code, you should start working on the easy ones until you are prepared for the medium and hard questions.  Overtime, you will become familiar with your high level and low level strategies for solving algorithmic coding problems.",
         responderId: 92,        
       },
-      2: {
-        id: 2,
+      202: {
+        id: 202,
         questionId: 20,
         body: "App Academy was a very intense and rewarding experience.  I learned how to code in Ruby and Javascript, as well as learn concepts like the Big O.  I've made a lot of great friends and learned a lot while I was in the program.  I would highly recommend this program to anyone who is serious about learning to code and becoming a programmer.",
         responderId: 72,        
       },
-      3: {
-        id: 3,
+      303: {
+        id: 303,
         questionId: 30,
         body: "A good strategy for undering recursions is to draw out each stack frame of the recursive problem/solution.  Doing so will help you understand that value that is being returned at each recursive step.",
         responderId: 82,        
       },
     },
     comments: {
-      1: {
+      11: {
         id: 1,
-        answerId: 1,
+        answerId: 101,
         body: "I have found that with more practice, I have become a lot better at solving the more complex LeetCode problems."
         commenterId: 82,        
       },
-      2: {
+      22: {
         id: 2,
-        answerId: 3,
+        answerId: 303,
         body: "This is a very good strategy for understanding recursions.  In addition to this, I was also very sure to think very hard about the return value of my base case.  This is crucial to successfully solving problems recursively."
         commenterId: 72,        
       },
