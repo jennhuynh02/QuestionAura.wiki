@@ -28,18 +28,21 @@
         id: 1,
         title: "What's the best strategy for becoming a Leet-codeist?",
         body: "I want to improve my skills in coding algorithms.",
+        topicId: 1,
         authorId: 1,        
       },
       2: {
         id: 2,
         username: "What was your experience like at App Academy?  Did you end up finding a job?",
         body: "I currently attend App Academy and am curious to know other people's experience and how AA has changed their life.",
+        topicId: 2,
         authorId: 1,
       },
       3: {
         id: 3,
         username: "What are some of the best tech companies to work for?",
         body: "In terms of: culture, room for growth, salary, perks, etc.",
+        topicId: 3,
         authorId: 2,
       },
       4: {
@@ -61,12 +64,33 @@
         answer: "Practice makes perfect. To get good at Leet code, you should start working on the easy ones until you are prepared for the medium and hard questions.  Overtime, you will become familiar with your high level and low level strategies for solving algorithmic coding problems.",
         responderId: 3,        
       }
-  },
-  ui: {
+    },
+    comments: {
+      1: {
+        id: 1,
+        commentId: "I have found that with more practice, I have become a lot better at solving the more complex LeetCode problems. Thanks!"
+        responderId: 1,        
+      }
+    },
+    topics: {
+      1: {
+        id: 1,
+        name: "coding"      
+      },
+      2: {
+        id: 2,
+        name: "bootcamp"      
+      },
+      3: {
+        id: 3,
+        name: "career"      
+      }
+    },
+    ui: {
     loading: true/false
-  },
-  errors: {
+    },
+    errors: {
     login: ["Incorrect username/password combination"],
-  },
-  session: { currentUserId: 3 }
+    },
+    session: { currentUserId: 3 }
 } 
