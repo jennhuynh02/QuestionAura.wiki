@@ -1,5 +1,7 @@
 ## Initial Sample State:
 - [ ] To be reviewed...
+***
+
 ```
 {
   entities: {
@@ -128,3 +130,8 @@
     session: { currentUserId: 3 }
 }
 ```
+***
+
+***
+
+***
