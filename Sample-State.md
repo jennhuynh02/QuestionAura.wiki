@@ -4,11 +4,11 @@
 {
   entities: {
     users: {
-      1: {
-        id: 1,
+      72: {
+        id: 72,
         username: "isaacstein",
         authoredQuestionIds: [1,2],
-        authoredAnswerIds: [1],
+        authoredAnswerIds: [2],
         authoredCommentIds: [2],
       },
       2: {
@@ -32,14 +32,14 @@
         title: "What's the best strategy for becoming a Leet-codeist?",
         body: "I want to improve my skills in coding algorithms.",
         topicId: 1,
-        askerId: 1,        
+        askerId: 72,        
       },
       2: {
         id: 2,
         username: "What was your experience like at App Academy?  Did you end up finding a job?",
         body: "I currently attend App Academy and am curious to know other people's experience and how AA has changed their life.",
         topicId: 2,
-        askerId: 1,
+        askerId: 72,
       },
       3: {
         id: 3,
@@ -74,7 +74,7 @@
         id: 2,
         questionId: 2,
         body: "App Academy was a very intense and rewarding experience.  I learned how to code in Ruby and Javascript, as well as learn concepts like the Big O.  I've made a lot of great friends and learned a lot while I was in the program.  I would highly recommend this program to anyone who is serious about learning to code and becoming a programmer.",
-        responderId: 1,        
+        responderId: 72,        
       },
       3: {
         id: 3,
@@ -94,7 +94,7 @@
         id: 2,
         answerId: 3,
         body: "This is a very good strategy for understanding recursions.  In addition to this, I was also very sure to think very hard about the return value of my base case.  This is crucial to successfully solving problems recursively."
-        commenterId: 1,        
+        commenterId: 72,        
       },
     },
     topics: {
