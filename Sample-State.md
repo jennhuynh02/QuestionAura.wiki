@@ -1,8 +1,6 @@
 ## Initial Sample State:
 - [ ] To be reviewed...
-***
-
-```javascript
+``` javascript
 {
   entities: {
     users: {
@@ -118,15 +116,17 @@
       },
     },
     ui: {
-    loading: true/false
+      loading: true/false
     },
     errors: {
-    login: ["Incorrect username/password combination"],
-    signup: ["Please choose another username and a secure password (minumum length: 6 characters)"],
-    question: ["Title and/or body must be filled"],
-    answer: ["Response must not be blank"],
-    comment: ["Please type out comment before submitting"]
+      login: ["Incorrect username/password combination"],
+      signup: ["Please choose another username and a secure password (minumum length: 6 characters)"],
+      question: ["Title and/or body must be filled"],
+      answer: ["Response must not be blank"],
+      comment: ["Please type out comment before submitting"]
     },
-    session: { currentUserId: 3 }
-}
-```
+    session: { 
+      currentUserId: 3 
+    },
+  },
+} 
