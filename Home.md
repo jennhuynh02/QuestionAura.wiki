@@ -18,3 +18,5 @@
 
 
 * [Frontend Routes](https://github.com/jennhuynh02/QuestionAura/wiki/Frontend-Routes)
+
+* [Debugging Log](https://docs.google.com/document/d/11Oeb9K5Ra3nxA3HWP12k2kZnH83hjMMHCFqQQxpPf_4/edit)
