@@ -1,6 +1,6 @@
 # Welcome to the QuestionAura wiki!
 
-- [ ] Link to live webpage: will be available soon! 
+Check out the app here: [Question Aura](https://question-aura.herokuapp.com/#/login)
 
 ## Question Aura Design Documents:
 
