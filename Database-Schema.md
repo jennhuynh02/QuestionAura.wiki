@@ -16,6 +16,7 @@
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
+| `topic_id`         | integer       | not null,indexed,foreign key |
 | `title`           | string        | not null                |
 | `body`            | text          | not null                |
 | `asker_id`       | integer       | not null,indexed,foreign key |
