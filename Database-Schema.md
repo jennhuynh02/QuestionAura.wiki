@@ -21,7 +21,6 @@
 | `body`            | text          | not null                |
 | `asker_id`       | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
-| `updated_at`      | datetime      | not null                |
 * `asker_id` references `users` table
 * belongs_to user
 * has_many answers
