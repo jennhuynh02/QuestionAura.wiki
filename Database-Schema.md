@@ -16,10 +16,9 @@
 | Column Name       | Data Type     | Details                 |
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
-| `topic_id`         | integer       | not null,indexed,foreign key |
-| `title`           | string        | not null                |
-| `body`            | text          | not null                |
-| `asker_id`       | integer       | not null,indexed,foreign key |
+| `topic_id`        | integer       | not null,indexed,foreign key |
+| `ask`             | string        | not null                |
+| `asker_id`        | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
 * `asker_id` references `users` table
