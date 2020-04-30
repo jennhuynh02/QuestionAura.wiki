@@ -121,7 +121,7 @@
     errors: {
       login: ["Invalid username/password combination"],
       signup: ["Please choose another username and a secure password (minumum length: 6 characters)"],
-      question: ["Please ask a question"],
+      question: ["Please ask your question"],
       answer: ["Response must not be blank"],
       comment: ["Please type out comment before submitting"]
     },
