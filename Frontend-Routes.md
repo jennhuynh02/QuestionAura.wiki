@@ -1,11 +1,9 @@
 # Frontend Routes
 
 ## Main
-- [ ] `/` - App & Navigation bar
+- [ ] `/` - App & Navigation bar Dashboard/Homepage/Feed
 - [ ] `/login` - Login form
 - [ ] `/signup` - Signup form
-- [ ] `/dashboard` - Dashboard/Homepage/Feed
-
 
 ## Questions
 - [ ] `/questions` - All questions
