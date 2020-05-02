@@ -61,39 +61,39 @@
     questions: {
       10: {
         id: 10,
-        ask: "What is Question Aura??",
-        topicId: 1,
-        askerId: 72,        
+        ask: "What is Question Aura?",
+        topicId: x,
+        askerId: 12,        
       },
       20: {
         id: 20,
         ask: "What's the best strategy for becoming a Leet-codeist?",
-        topicId: 1,
-        askerId: 72,        
+        topicId: x,
+        askerId: 22,        
       },
       30: {
         id: 30,
         ask: "What was your experience like at App Academy?",
-        topicId: 2,
-        askerId: 72,
+        topicId: x,
+        askerId: 32,
       },
       40: {
         id: 40,
         ask: "What are some of the best tech companies to work for in terms of: culture, room for growth, salary, perks, etc.?",
-        topicId: 3,
-        askerId: 82,
+        topicId: x,
+        askerId: 42,
       },
       50: {
         id: 50,
         ask: "How do I help myself better understand recursions?",
-        topicId: 1,
-        askerId: 92,
+        topicId: x,
+        askerId: 52,
       },
       60: {
         id: 60,
         ask: "What are useful websites/applications for finance?  I'm looking for tools for investing and managing my finances.",
-        topicId: 4,
-        askerId: 92,
+        topicId: x,
+        askerId: 62,
       }
     },
     answers: {
