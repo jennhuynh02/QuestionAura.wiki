@@ -3,33 +3,51 @@
 {
   entities: {
     users: {
-      72: {
-        id: 72,
+      12: {
+        id: 12,
+        first_name: "Guest",
+        last_name: "User",
+        email: "guestuser@questionaura.com",
+        authoredQuestionIds: [x,x],
+        authoredAnswerIds: [x],
+        authoredCommentIds: [x],
+      },
+      22: {
+        id: 22,
         first_name: "Isaac",
         last_name: "Newdon",
         email: "isaacstein@gmail.com",
-        authoredQuestionIds: [10,20],
-        authoredAnswerIds: [202],
-        authoredCommentIds: [22],
+        authoredQuestionIds: [x,x],
+        authoredAnswerIds: [x],
+        authoredCommentIds: [x],
       },
-      82: {
-        id: 2,
+      32: {
+        id: 32,
         first_name: "Wayne",
         last_name: "Brazy",
         email: "allthewayne@yahoo.com",
-        authoredQuestionIds: [30],
-        authoredAnswerIds: [303],
-        authoredCommentIds: [11],
+        authoredQuestionIds: [x],
+        authoredAnswerIds: [x],
+        authoredCommentIds: [x],
       },
-      92: {
-        id: 3,
+      42: {
+        id: 42,
         first_name: "James",
         last_name: "Bands",
         email: "jayjames@hotmail.com",
-        authoredQuestionIds: [40,50],
-        authoredAnswerIds: [101],
-        authoredCommentIds: [],
-      }
+        authoredQuestionIds: [x,x],
+        authoredAnswerIds: [x],
+        authoredCommentIds: [x],
+      },
+      62: {
+        id: 62,
+        first_name: "Dandan",
+        last_name: "Who",
+        email: "danny@dannydash.com",
+        authoredQuestionIds: [x,x],
+        authoredAnswerIds: [x],
+        authoredCommentIds: [x],
+      },
     },
     questions: {
       10: {
@@ -40,7 +58,7 @@
       },
       20: {
         id: 20,
-        ask: "What was your experience like at App Academy?  Did you end up finding a job?",
+        ask: "What was your experience like at App Academy?",
         topicId: 2,
         askerId: 72,
       },
@@ -52,7 +70,7 @@
       },
       40: {
         id: 40,
-        ask: "How do I help myself better understand recursions.?",
+        ask: "How do I help myself better understand recursions?",
         topicId: 1,
         askerId: 92,
       },
