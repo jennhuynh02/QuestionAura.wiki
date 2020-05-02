@@ -39,6 +39,15 @@
         authoredAnswerIds: [x],
         authoredCommentIds: [x],
       },
+      52: {
+        id: 52,
+        first_name: "Dadarick",
+        last_name: "Yawns",
+        email: "imthedad@me.com",
+        authoredQuestionIds: [x,x],
+        authoredAnswerIds: [x],
+        authoredCommentIds: [x],
+      },
       62: {
         id: 62,
         first_name: "Dandan",
