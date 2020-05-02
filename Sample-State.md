@@ -94,7 +94,7 @@
         ask: "What are useful websites/applications for finance?  I'm looking for tools for investing and managing my finances.",
         topicId: x,
         askerId: 62,
-      }
+      },
     },
     answers: {
       101: {
