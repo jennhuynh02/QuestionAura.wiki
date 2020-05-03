@@ -9,7 +9,7 @@
         last_name: "User",
         email: "guestuser@questionaura.com",
         authoredQuestionIds: [10],
-        authoredAnswerIds: [505],
+        authoredAnswerIds: [404],
         authoredCommentIds: [x],
       },
       22: {
@@ -18,7 +18,7 @@
         last_name: "Newdon",
         email: "isaacstein@gmail.com",
         authoredQuestionIds: [20],
-        authoredAnswerIds: [404],
+        authoredAnswerIds: [101],
         authoredCommentIds: [x],
       },
       32: {
@@ -27,7 +27,7 @@
         last_name: "Brazy",
         email: "allthewayne@yahoo.com",
         authoredQuestionIds: [30],
-        authoredAnswerIds: [303],
+        authoredAnswerIds: [505],
         authoredCommentIds: [x],
       },
       42: {
