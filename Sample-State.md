@@ -36,7 +36,7 @@
         last_name: "Bands",
         email: "jayjames@hotmail.com",
         authoredQuestionIds: [40],
-        authoredAnswerIds: [x],
+        authoredAnswerIds: [606],
         authoredCommentIds: [x],
       },
       52: {
@@ -126,6 +126,12 @@
         questionId: 40,
         body: "The best tech companies to work for are in San Francisco and Silicon Valley - companies include Google, Facebook, Square, Splunk, DoorDash, Samsara, Salesforces, and other startups that value a good culture.",
         responderId: 12,        
+      },
+      606: {
+        id: 606,
+        questionId: 60,
+        body: "Good finance management apps include Capital One, Robinhood, Chase Bank, and a good excel sheet to help you keep track of your finances.  An excel sheet, while tedious, will walk you through your spending habits.",
+        responderId: 42,        
       }
     },
     comments: {
