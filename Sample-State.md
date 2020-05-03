@@ -120,6 +120,12 @@
         questionId: 10,
         body: "Question Aura is an attempt at cloning the author programmer's favorite website - Quora.",
         responderId: 22,        
+      },
+      505: {
+        id: 505,
+        questionId: 40,
+        body: "The best tech companies to work for are in San Francisco and Silicon Valley - companies include Google, Facebook, Square, Splunk, DoorDash, Samsara, Salesforces, and other startups that value a good culture.",
+        responderId: 12,        
       }
     },
     comments: {
