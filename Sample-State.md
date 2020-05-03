@@ -97,8 +97,8 @@
       },
     },
     answers: {
-      101: {
-        id: 101,
+      202: {
+        id: 202,
         questionId: 20,
         body: "Practice makes perfect. To get good at Leet code, you should start working on the easy ones until you are prepared for the medium and hard questions.  Overtime, you will become familiar with your high level and low level strategies for solving algorithmic coding problems.",
         responderId: 62,        
