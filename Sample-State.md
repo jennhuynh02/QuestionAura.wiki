@@ -18,7 +18,7 @@
         last_name: "Newdon",
         email: "isaacstein@gmail.com",
         authoredQuestionIds: [20,x],
-        authoredAnswerIds: [x],
+        authoredAnswerIds: [404],
         authoredCommentIds: [x],
       },
       32: {
@@ -115,6 +115,12 @@
         body: "A good strategy for understanding recursions is to draw out each stack frame of the recursive problem/solution.  Doing so will help you understand that value that is being returned at each recursive step.",
         responderId: 32,        
       },
+      404: {
+        id: 404,
+        questionId: 10,
+        body: "Question Aura is an attempt at cloning the author programmer's favorite website - Quora.",
+        responderId: 22,        
+      }
     },
     comments: {
       11: {
