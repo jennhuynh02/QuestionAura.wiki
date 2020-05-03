@@ -99,20 +99,20 @@
     answers: {
       101: {
         id: 101,
-        questionId: 10,
+        questionId: 20,
         body: "Practice makes perfect. To get good at Leet code, you should start working on the easy ones until you are prepared for the medium and hard questions.  Overtime, you will become familiar with your high level and low level strategies for solving algorithmic coding problems.",
         responderId: 92,        
       },
       202: {
         id: 202,
-        questionId: 20,
+        questionId: 30,
         body: "App Academy was a very intense and rewarding experience.  I learned how to code in Ruby and Javascript, as well as learn concepts like the Big O.  I've made a lot of great friends and learned a lot while I was in the program.  I would highly recommend this program to anyone who is serious about learning to code and becoming a programmer.",
         responderId: 72,        
       },
       303: {
         id: 303,
-        questionId: 30,
-        body: "A good strategy for undering recursions is to draw out each stack frame of the recursive problem/solution.  Doing so will help you understand that value that is being returned at each recursive step.",
+        questionId: 40,
+        body: "A good strategy for understanding recursions is to draw out each stack frame of the recursive problem/solution.  Doing so will help you understand that value that is being returned at each recursive step.",
         responderId: 82,        
       },
     },
