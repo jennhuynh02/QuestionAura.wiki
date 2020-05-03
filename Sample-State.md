@@ -27,7 +27,7 @@
         last_name: "Brazy",
         email: "allthewayne@yahoo.com",
         authoredQuestionIds: [30],
-        authoredAnswerIds: [x],
+        authoredAnswerIds: [303],
         authoredCommentIds: [x],
       },
       42: {
@@ -45,7 +45,7 @@
         last_name: "Yawns",
         email: "imthedad@me.com",
         authoredQuestionIds: [50,x],
-        authoredAnswerIds: [x],
+        authoredAnswerIds: [202],
         authoredCommentIds: [x],
       },
       62: {
