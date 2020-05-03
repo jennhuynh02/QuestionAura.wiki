@@ -31,7 +31,7 @@
 | ----------------- |:-------------:| -----------------------:|
 | `id`              | integer       | not null, primary key   |
 | `question_id`     | integer       | not null,indexed,foreign key |
-| `answers          | text          | not null                |
+| `answers`         | text          | not null                |
 | `responder_id`    | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
