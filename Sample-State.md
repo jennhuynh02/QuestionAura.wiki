@@ -45,7 +45,7 @@
         last_name: "Yawns",
         email: "imthedad@me.com",
         authoredQuestionIds: [50],
-        authoredAnswerIds: [202],
+        authoredAnswerIds: [303],
         authoredCommentIds: [x],
       },
       62: {
@@ -54,7 +54,7 @@
         last_name: "Who",
         email: "danny@dannydash.com",
         authoredQuestionIds: [60],
-        authoredAnswerIds: [101],
+        authoredAnswerIds: [202],
         authoredCommentIds: [x],
       },
     },
