@@ -97,6 +97,12 @@
       },
     },
     answers: {
+      101: {
+        id: 101,
+        questionId: 10,
+        body: "Question Aura is an attempt at cloning the author programmer's favorite website - Quora.",
+        responderId: 22,        
+      },
       202: {
         id: 202,
         questionId: 20,
@@ -109,23 +115,17 @@
         body: "App Academy was a very intense and rewarding experience.  I learned how to code in Ruby and Javascript, as well as learn concepts like the Big O.  I've made a lot of great friends and learned a lot while I was in the program.  I would highly recommend this program to anyone who is serious about learning to code and becoming a programmer.",
         responderId: 52,        
       },
-      505: {
-        id: 505,
-        questionId: 50,
-        body: "A good strategy for understanding recursions is to draw out each stack frame of the recursive problem/solution.  Doing so will help you understand that value that is being returned at each recursive step.",
-        responderId: 32,        
-      },
-      101: {
-        id: 101,
-        questionId: 10,
-        body: "Question Aura is an attempt at cloning the author programmer's favorite website - Quora.",
-        responderId: 22,        
-      },
       404: {
         id: 404,
         questionId: 40,
         body: "The best tech companies to work for are in San Francisco and Silicon Valley - companies include Google, Facebook, Square, Splunk, DoorDash, Samsara, Salesforces, and other startups that value a good culture.",
         responderId: 12,        
+      },
+      505: {
+        id: 505,
+        questionId: 50,
+        body: "A good strategy for understanding recursions is to draw out each stack frame of the recursive problem/solution.  Doing so will help you understand that value that is being returned at each recursive step.",
+        responderId: 32,        
       },
       606: {
         id: 606,
