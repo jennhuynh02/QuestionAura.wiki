@@ -7,13 +7,13 @@
 - [x] Guest/demo login button.
 
 ### 2. README (0.5 day)
-- [ ] A production README which explains how to download and utilize the application.
+- [x] A production README which explains how to download and utilize the application.
 
 ### 3. Hosted on Heroku (0.5 day)
 - [x] Link will be provided on the Wiki home page.
 
 ### 4. Questions (2 days)
-- [ ] Logged in users can **create, read, update, and delete** questions. **(CRUD)** 
+- [x] Logged in users can **create, read, update, and delete** questions. **(CRUD)** 
 - [ ] Only logged in users can edit and delete questions hthat they have asked.
 
 ### 5. Answers/comments on answers (2 days)
