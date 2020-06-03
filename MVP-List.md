@@ -14,10 +14,10 @@
 
 ### 4. Questions (2 days)
 - [x] Logged in users can **create, read, update, and delete** questions. **(CRUD)** 
-- [ ] Only logged in users can edit and delete questions hthat they have asked.
+- [x] Only logged in users can edit and delete questions that they have asked.
 
 ### 5. Answers/comments on answers (2 days)
-- [ ] Logged in users can answer questions, as well as edit/delete their response.
+- [x] Logged in users can answer questions, as well as edit/delete their response.
 - [ ] Logged in users can leave comments on answers, as well as edit/delete their response.
 
 ### 6. Search Questions (2 days)
