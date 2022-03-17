@@ -20,3 +20,5 @@ Link to live webpage: [Question Aura](https://question-aura.herokuapp.com/#/logi
 * [Frontend Routes](https://github.com/jennhuynh02/QuestionAura/wiki/Frontend-Routes)
 
 * [Debugging Log](https://docs.google.com/document/d/1iJgr5tkqASQELE8cMJGcbkcMAOOaOPEvxwIOVu6gxu4/edit)
+
+* [Security Update](https://github.com/jennhuynh02/QuestionAura/wiki/Security-Update)
