@@ -1,0 +1,1 @@
+It's been a while since I have worked on this project.  One of my good friends was poking around sniffing for security vulnerabilities.  Figured I would add him as a co-contributor and have him make the updates :) 
