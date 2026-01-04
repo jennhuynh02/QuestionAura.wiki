@@ -1,67 +1,94 @@
-# Database Schema
+# Schema
 
 ## **`users`**
 | Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
-| `email`           | string        | not null,indexed,unique |
-| `first_name`      | string        | not null,indexed        |
-| `last_name`       | string        | not null,indexed        |
-| `password_digest` | string        | not null                |
-| `session_token`   | string        | not null,indexed,unique |
-* has_many questions
-* has_many answers
-
-## **`questions`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
-| `topic_id`        | integer       | not null,indexed,foreign key |
-| `ask`             | string        | not null                |
+	@@ -21,10 +21,11 @@
 | `asker_id`        | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* has_many answers
+* `asker_id` references `users` table
 * belongs_to user
-  * `asker_id` references `users` table
+* has_many answers
 * belongs_to topic
-  * `topic_id` references `topics` table
 
 ## **`answers`**
 | Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
-| `question_id`     | integer       | not null,indexed,foreign key |
-| `answers`         | text          | not null                |
+	@@ -35,11 +36,11 @@
 | `responder_id`    | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* has_many comments
+* `responder_id` references `users` table
+* `question_id` references `questions` table
 * belongs_to question
-  * `question_id` references `questions` table
 * belongs_to user
-  * `responder_id` references `users` table
+* has_many comments
 
 
 ## **`comments`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
-| `answer_id`       | integer       | not null,indexed,foreign key |
-| `body`            | text          | not null                |
+	@@ -51,10 +52,10 @@
 | `commenter_id`    | integer       | not null,indexed,foreign key |
 | `created_at`      | datetime      | not null                |
 | `updated_at`      | datetime      | not null                |
-* belongs_to user
-  * `commenter_id` references `users` table
+* `commenter_id` references `users` table
+* `answer_id` references `answers` table
 * belongs_to answer
-  * `answer_id` references `answers` table
+* belongs_to user
 
 
 ## **`topics`**
-| Column Name       | Data Type     | Details                 |
-| ----------------- |:-------------:| -----------------------:|
-| `id`              | integer       | not null, primary key   |
+	@@ -64,56 +65,3 @@
 | `name`            | string        | not null,indexed,unique        |
 
 * has_many questions
+
+
+# Bonus Schemas:
+## **`response_shares`**
+| Column Name       | Data Type     | Details                 |
+| ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
+| `response_id`     | integer       | not null,indexed,foreign key |
+| `viewer_id`       | integer       | not null,indexed,foreign key |
+| `responder_id`    | string        | not null,indexed,foreign key |
+| `created_at`      | datetime      | not null                |
+| `updated_at`      | datetime      | not null                |
+* `responder_id` references `users`
+* `question_id` references `questions`
+* index on `[:responder_id, :title_id], index: true`
+
+
+## **`upvotes`**
+| Column Name       | Data Type     | Details                 |
+| ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
+| `viewer_id`       | integer       | not null,indexed,foreign key |
+| `response_id`     | integer       | not null,indexed,foreign key |
+| `created_at`      | datetime      | not null                |
+| `updated_at`      | datetime      | not null                |
+* index on `[:response_id, :viewer_id], index: true`
+
+
+## **`downvotes`**
+| Column Name       | Data Type     | Details                 |
+| ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
+| `viewer_id`       | integer       | not null,indexed,foreign key |
+| `downvoteable_type` | string      | not null                |
+| `downvoteable_id`   | integer     | not null                |
+| `created_at`      | datetime      | not null                |
+| `updated_at`      | datetime      | not null                |
+* index on `[:downvoteable_type, :downvoteable_id], index: true`
+* polymorphic table to downvote both: questions and responses
+
+
+## **`follows`**
+| Column Name       | Data Type     | Details                 |
+| ----------------- |:-------------:| -----------------------:|
+| `id`              | integer       | not null, primary key   |
+| `user_id`         | integer       | not null,indexed,foreign key |
+| `followable_type` | string        | not null
+| `followable_id`   | integer       | not null,indexed,foreign key |
+| `created_at`      | datetime      | not null                |
+| `updated_at`      | datetime      | not null                |
+* index on `[:followable_type, :followable_id], index: true`
+* polymorphic table to follow both: questions and other users
